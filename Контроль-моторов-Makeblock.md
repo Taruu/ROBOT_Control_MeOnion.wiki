@@ -7,8 +7,8 @@
 Пример:
 
 
-![шаблон для команд для DC моторов и сервоприводов](http://screenshot.ru/upload/images/2017/01/14/8d39117edf8bc2e96c07f.jpg)
+![шаблон для команд для DC моторов и сервоприводов](http://screenshot.ru/upload/images/2017/01/14/6bbc5e33e99d398595fef.jpg)
 
-
+Ниже будут показаны 
 
 
